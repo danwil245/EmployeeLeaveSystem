@@ -1,0 +1,86 @@
+/* --- Global Styles --- */
+.root {
+    -fx-font-family: 'Arial';
+    -fx-background-color: #F4F7FA;
+}
+
+/* --- Labels --- */
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333;
+}
+
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0077c2;
+}
+
+#errorLabel {
+    -fx-font-size: 12px;
+    -fx-text-fill: #D32F2F;
+}
+
+#statusLabel {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* --- Buttons --- */
+.button {
+    -fx-background-color: #0077c2;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 15px;
+}
+
+.button:hover {
+    -fx-background-color: #005A9A;
+    -fx-cursor: hand;
+}
+
+/* --- Special Logout Button --- */
+.logout-button {
+    -fx-background-color: #888888;
+}
+.logout-button:hover {
+    -fx-background-color: #666666;
+}
+
+/* --- Table Styles --- */
+.table-view .column-header-background {
+    -fx-background-color: #0077c2;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* --- THIS IS THE FIX --- */
+.table-view .cell {
+    -fx-font-size: 13px;
+    /* -fx-padding: 5px;  <-- THIS CONFLICTING LINE IS NOW REMOVED */
+}
+/* --- END OF FIX --- */
+
+/* --- Tab Pane --- */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #E0E0E0;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #F4F7FA;
+    -fx-padding: 8px 15px;
+    -fx-font-size: 14px;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-border-color: #0077c2;
+    -fx-border-width: 0 0 3px 0;
+}
